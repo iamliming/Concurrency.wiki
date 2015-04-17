@@ -1,6 +1,6 @@
     copyOnWrite是读写分离的容器
 
-    add remove等操作是有并发控制的,而读操作是没有并发控制的
+    add remove等操作是有并发控制的,而读操作是没有并发控制的,可以保证读的高并发
 
 >     transient final ReentrantLock lock = new ReentrantLock();
 >     final Object[] getArray() {
